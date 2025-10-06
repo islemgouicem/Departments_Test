@@ -4,13 +4,14 @@ import { ChevronRight } from "lucide-react"
 import questionsData from "../data/questions.json"
 
 const Test = () => {
+
     const navigate = useNavigate()
     const [currentQuestion, setCurrentQuestion] = useState(0)
     const [answers, setAnswers] = useState({})
     const [selectedOption, setSelectedOption] = useState(null)
 
     const totalQuestions = questionsData.length
-    const progress = ((currentQuestion + 1) / totalQuestions) * 100
+    const progress = ((currentQuestion) / totalQuestions) * 100
 
     useEffect(() => {
         // Load saved answer for current question
@@ -56,6 +57,7 @@ const Test = () => {
 
                 {/* Main card */}
                 <div className="quiz-card relative">
+
                     {/* Header */}
                     <div className="text-center mb-8">
                         <h1 className="text-2xl md:text-3xl font-black mb-2 uppercase tracking-tight">
