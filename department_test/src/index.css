@@ -1,70 +1,101 @@
 @import "tailwindcss";
 
-:root {
-  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
-  line-height: 1.5;
-  font-weight: 400;
+@theme {
+  --color-background: #ffba49;
+  --color-foreground: #000000;
+  --color-card: #ffffff;
+  --color-primary: #ffba49;
+  --color-secondary: #36ec95;
+  --color-accent: #9553e4;
+  --color-border: #000000;
+  --color-input: #000000;
 
-  color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
+  --color-quiz-green: #36ec95;
+  --color-quiz-purple: #9d4edd;
+  --color-quiz-pink: #ff3f84;
+  --color-quiz-yellow: #faff00;
 
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
+  --radius-2xl: 1rem;
 
-a {
-  font-weight: 500;
-  color: #646cff;
-  text-decoration: inherit;
-}
-a:hover {
-  color: #535bf2;
-}
-
-body {
-  margin: 0;
-  display: flex;
-  place-items: center;
-  min-width: 320px;
-  min-height: 100vh;
+  --font-gilroy-regular: "Gilroy-Regular", sans-serif;
+  --font-gilroy-bold: "Gilroy-Bold", sans-serif;
+  --font-gilroy-heavy: "Gilroy-Heavy", sans-serif;
+  --font-gilroy-light: "Gilroy-Light", sans-serif;
+  --font-gilroy-medium: "Gilroy-Medium", sans-serif;
 }
 
-h1 {
-  font-size: 3.2em;
-  line-height: 1.1;
-}
-
-button {
-  border-radius: 8px;
-  border: 1px solid transparent;
-  padding: 0.6em 1.2em;
-  font-size: 1em;
-  font-weight: 500;
-  font-family: inherit;
-  background-color: #1a1a1a;
-  cursor: pointer;
-  transition: border-color 0.25s;
-}
-button:hover {
-  border-color: #646cff;
-}
-button:focus,
-button:focus-visible {
-  outline: 4px auto -webkit-focus-ring-color;
-}
-
-@media (prefers-color-scheme: light) {
-  :root {
-    color: #213547;
-    background-color: #ffffff;
+@layer base {
+  * {
+    @apply border-border;
   }
-  a:hover {
-    color: #747bff;
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
   }
-  button {
-    background-color: #f9f9f9;
+
+  .grid-pattern {
+    background-image: linear-gradient(
+        to right,
+        rgba(0, 0, 0, 0.1) 1px,
+        transparent 1px
+      ),
+      linear-gradient(to bottom, rgba(0, 0, 0, 0.1) 1px, transparent 1px);
+    background-size: 58px 58px;
   }
+  .font-gilroy-regular {
+    font-family: var(--font-gilroy-regular);
+  }
+
+  .font-gilroy-bold {
+    font-family: var(--font-gilroy-bold);
+  }
+
+  .font-gilroy-heavy {
+    font-family: var(--font-gilroy-heavy);
+  }
+
+  .font-gilroy-light {
+    font-family: var(--font-gilroy-light);
+  }
+
+  .font-gilroy-medium {
+    font-family: var(--font-gilroy-medium);
+  }
+}
+
+@utility btn-quiz {
+  @apply px-8 py-4 rounded-full font-bold font-gilroy-bold text-base transition-all duration-200
+    border-2 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]
+    hover:shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]
+    hover:translate-x-[2px] hover:translate-y-[2px]
+    active:shadow-none active:translate-x-[4px] active:translate-y-[4px];
+}
+
+@utility btn-quiz-primary {
+  @apply btn-quiz bg-accent text-foreground;
+}
+
+@utility btn-quiz-secondary {
+  @apply btn-quiz bg-secondary text-foreground;
+}
+
+@utility btn-quiz-orange {
+  @apply btn-quiz bg-primary text-foreground;
+}
+
+@utility quiz-card {
+  @apply bg-card rounded-[7px] border-4 border-black shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] p-8;
+}
+
+@utility answer-option {
+  @apply w-full px-6 py-4 rounded-2xl border-2 border-black font-semibold text-sm
+    transition-all duration-200 hover:translate-x-[2px] hover:translate-y-[2px];
+}
+
+@utility answer-option-default {
+  @apply answer-option bg-white text-foreground hover:bg-gray-50;
+}
+
+@utility answer-option-selected {
+  @apply answer-option bg-primary text-foreground;
 }

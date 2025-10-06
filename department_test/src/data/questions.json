@@ -1,0 +1,102 @@
+[
+    {
+        "id": 1,
+        "question": "What type of activities do you enjoy most?",
+        "options": [
+            "Creating visual designs and graphics",
+            "Analyzing data and solving problems",
+            "Writing and communicating ideas",
+            "Building and fixing things"
+        ]
+    },
+    {
+        "id": 2,
+        "question": "Which work environment appeals to you?",
+        "options": [
+            "Creative studio with design tools",
+            "Tech lab with latest equipment",
+            "Collaborative office space",
+            "Outdoor or hands-on workspace"
+        ]
+    },
+    {
+        "id": 3,
+        "question": "What skills do you want to develop?",
+        "options": [
+            "Design and creativity",
+            "Programming and technology",
+            "Communication and leadership",
+            "Engineering and mechanics"
+        ]
+    },
+    {
+        "id": 4,
+        "question": "How do you prefer to work?",
+        "options": [
+            "Independently on creative projects",
+            "In teams solving complex problems",
+            "Leading and coordinating groups",
+            "Hands-on practical work"
+        ]
+    },
+    {
+        "id": 5,
+        "question": "What motivates you the most?",
+        "options": [
+            "Creating beautiful things",
+            "Innovation and technology",
+            "Helping and teaching others",
+            "Building tangible solutions"
+        ]
+    },
+    {
+        "id": 6,
+        "question": "Which subject interests you most?",
+        "options": [
+            "Art and Design",
+            "Mathematics and Science",
+            "Languages and Literature",
+            "Physics and Engineering"
+        ]
+    },
+    {
+        "id": 7,
+        "question": "What's your ideal project?",
+        "options": [
+            "Designing a brand identity",
+            "Developing a mobile app",
+            "Creating a marketing campaign",
+            "Constructing a prototype"
+        ]
+    },
+    {
+        "id": 8,
+        "question": "How do you approach challenges?",
+        "options": [
+            "Think creatively and visually",
+            "Analyze logically and systematically",
+            "Collaborate and communicate",
+            "Experiment and iterate"
+        ]
+    },
+    {
+        "id": 9,
+        "question": "What tools excite you the most?",
+        "options": [
+            "Design software like Photoshop",
+            "Programming languages and IDEs",
+            "Presentation and writing tools",
+            "Workshop tools and equipment"
+        ]
+    },
+    {
+        "id": 10,
+        "question": "What's your dream career?",
+        "options": [
+            "Graphic Designer or Artist",
+            "Software Developer or Data Scientist",
+            "Marketing Manager or Writer",
+            "Mechanical Engineer or Architect"
+        ]
+    }
+]
