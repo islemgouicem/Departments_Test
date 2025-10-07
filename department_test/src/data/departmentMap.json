@@ -1,0 +1,82 @@
+{
+  "ENTJ": {
+    "department": "Relex",
+    "personality_summary": "A confident and goal-driven leader who likes taking charge and making things happen.",
+    "department_fit": "Relex is great for people who enjoy leading projects, closing deals, and turning big ideas into real results."
+  },
+  "ENTP": {
+    "department": "Relex",
+    "personality_summary": "A quick thinker who loves sharing ideas and finding smart ways to convince others.",
+    "department_fit": "Relex is perfect for those who like debating, brainstorming, and making bold moves in real-world situations."
+  },
+  "ESTJ": {
+    "department": "Events",
+    "personality_summary": "An organized and reliable planner who knows how to bring order to chaos.",
+    "department_fit": "Events is a good fit for people who enjoy managing details, leading teams, and making sure everything runs smoothly."
+  },
+  "ESFJ": {
+    "department": "Events",
+    "personality_summary": "A friendly and energetic person who loves being around others and lifting the group’s spirit.",
+    "department_fit": "Events is a fun place to connect with people, organize activities, and make everyone feel included and excited."
+  },
+  "INTP": {
+    "department": "Dev",
+    "personality_summary": "A curious and logical thinker who enjoys solving problems and exploring new ideas.",
+    "department_fit": "Dev is a great place to work on coding, systems, and creative solutions that make things work better."
+  },
+  "ISTP": {
+    "department": "Dev",
+    "personality_summary": "A calm and practical person who learns best by doing and fixing things hands-on.",
+    "department_fit": "Dev gives a chance to build real projects, test ideas, and find efficient ways to solve problems."
+  },
+  "ISFP": {
+    "department": "Design",
+    "personality_summary": "A quiet and artistic creator who likes expressing feelings through visuals and style.",
+    "department_fit": "Design allows space to be creative, work with colors and layouts, and make ideas look amazing."
+  },
+  "INFP": {
+    "department": "Design",
+    "personality_summary": "An imaginative and thoughtful person who looks for meaning and beauty in everything.",
+    "department_fit": "Design helps turn creative ideas into visuals that inspire and express deep thoughts or values."
+  },
+  "ENFP": {
+    "department": "Marketing",
+    "personality_summary": "An energetic and creative communicator who brings excitement to every idea.",
+    "department_fit": "Marketing is great for people who love sharing ideas, connecting with others, and making things stand out."
+  },
+  "ESFP": {
+    "department": "Marketing",
+    "personality_summary": "A lively and outgoing person who naturally draws attention and spreads good energy.",
+    "department_fit": "Marketing fits those who enjoy being expressive, creating buzz, and making events or campaigns come alive."
+  },
+  "ENFJ": {
+    "department": "Communication",
+    "personality_summary": "A warm and inspiring person who easily connects and motivates others.",
+    "department_fit": "Communication is perfect for people who like working with teams, sharing ideas clearly, and keeping everyone connected."
+  },
+  "ISFJ": {
+    "department": "HR",
+    "personality_summary": "A caring and dependable person who makes sure everyone feels supported and organized.",
+    "department_fit": "HR is great for those who like helping others, building trust, and keeping things running smoothly behind the scenes."
+  },
+  "INFJ": {
+    "department": "Health",
+    "personality_summary": "A calm and thoughtful person who cares deeply about people’s well-being.",
+    "department_fit": "Health offers a chance to support others, promote balance, and bring comfort to those around you."
+  },
+  "INTJ": {
+    "department": "Culture",
+    "personality_summary": "A focused and strategic thinker who likes giving structure and meaning to ideas.",
+    "department_fit": "Culture lets people plan meaningful activities, tell stories, and shape the club’s identity and values."
+  },
+  "ESTP": {
+    "department": "Sports",
+    "personality_summary": "An active and confident doer who loves competition and fast results.",
+    "department_fit": "Sports is perfect for those who enjoy action, teamwork, and challenges that keep things exciting."
+  },
+  "ISTJ": {
+    "department": "Sports",
+    "personality_summary": "A disciplined and reliable person who likes structure and steady progress.",
+    "department_fit": "Sports suits people who value practice, routine, and achieving goals through consistent effort."
+  }
+}
