@@ -1,5 +1,7 @@
+import departmentMap from "../data/departmentMap.json";
+
 // deducing the personality type using the traitCounts
-function getMajorityType(traitCounts) {
+export function getMajorityType(traitCounts) {
   const pairs = [
     ['E', 'I'],
     ['S', 'N'],
@@ -21,7 +23,7 @@ function getMajorityType(traitCounts) {
 }
 
 
-function getMinorityType(traitCounts) {
+export function getMinorityType(traitCounts) {
   const pairs = [
     ['E', 'I'],
     ['S', 'N'],
@@ -44,13 +46,10 @@ function getMinorityType(traitCounts) {
 
 
 // mapping mbti => department
-// Load the JSON file once
-const data = JSON.parse(fs.readFileSync('./data/departmentMap.json', 'utf-8'));
-
-function getDepartmentInfo(mbti) {
+export function getDepartmentInfo(mbti) {
   const type = mbti.toUpperCase();
-  if (data[type]) {
-    return data[type];
+  if (departmentMap[type]) {
+    return departmentMap[type];
   } else {
     console.log("Unknown personality type:", mbti);
     return null;

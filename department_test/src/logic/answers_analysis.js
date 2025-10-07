@@ -1,9 +1,7 @@
 import mbtiMap from '../data/mbtiMap.json';
 
-const mbtiMap = require('../data/mbtiMap.json');
-
 // converting the answers to counts
-function answersToCounts(answers) {
+export function answersToCounts(answers) {
 
   // answers format:
   // {
@@ -27,7 +25,7 @@ function answersToCounts(answers) {
 
   for (let qstID in answers) {
     const optionIndex = answers[qstID];
-    const traits = mbtiMap.questions[qstID][optionIndex];
+    const traits = mbtiMap.questions[(parseInt(qstID) + 1).toString()][optionIndex];
     traits.forEach(trait => {
       traitCounts[trait]++;
     });

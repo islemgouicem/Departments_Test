@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom"
 import { ChevronRight } from "lucide-react"
 import questionsData from "../data/questions.json"
 import { answersToCounts } from "../logic/answers_analysis"
-import { getMajorityType, getMinorityType, getDepartmentInfo } from "../logic/personality_analysis"
+import { getMajorityType, getDepartmentInfo } from "../logic/personality_analysis"
 
 
 const Test = () => {
@@ -31,21 +31,26 @@ const Test = () => {
 
     const handleContinue = () => {
         if (selectedOption !== null) {
-            setAnswers({ ...answers, [currentQuestion]: selectedOption })
+            const updatedAnswers = { ...answers, [currentQuestion]: selectedOption }
+            setAnswers(updatedAnswers)
+            console.log(selectedOption)
 
             if (currentQuestion < totalQuestions - 1) {
                 setCurrentQuestion(currentQuestion + 1)
             } else {
                 // ANALYSIS
-                // const counts = answersToCounts(updatedAnswers)
-                // const mbtiType = getMajorityType(counts)
-                // const department = getDepartmentInfo(mbtiType)
-                // console.log(mbtiType)
-                // console.log(department)
+                const counts = answersToCounts(updatedAnswers)
+                const mbtiType = getMajorityType(counts)
+                const department = getDepartmentInfo(mbtiType)
+
+                console.log("MBTI Type:", mbtiType)
+                console.log("Department Info:", department)
+
                 navigate("/results")
             }
         }
     }
+
 
     const handleBack = () => {
         if (currentQuestion > 0) {

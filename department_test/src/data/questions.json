@@ -38,5 +38,115 @@
             "Use both logic and intuition",
             "Go with what feels right to you"
         ]
+    },
+    {
+        "id": 5,
+        "question": "You get the most done when:",
+        "options": [
+            "You follow a plan or schedule",
+            "You adapt to changes easily",
+            "You explore new ideas or approaches",
+            "You stay focused on one task at a time"
+        ]
+    },
+    {
+        "id": 6,
+        "question": "You remember things best when you:",
+        "options": [
+            "See patterns or connect ideas together",
+            "Remember real examples or facts",
+            "Feel emotionally connected to it",
+            "Write notes or make lists"
+        ]
+    },
+    {
+        "id": 7,
+        "question": "When solving a problem with classmates, you:",
+        "options": [
+            "Like to brainstorm creative ideas",
+            "Focus on practical steps and solutions",
+            "Consider everyone's feelings and opinions",
+            "Think things through logically first"
+        ]
+    },
+    {
+        "id": 8,
+        "question": "When you have a deadline, you:",
+        "options": [
+            "Plan ahead and stay on schedule",
+            "Adjust your work if things change",
+            "Make sure everyone's treated fairly",
+            "Work best when you feel inspired"
+        ]
+    },
+    {
+        "id": 9,
+        "question": "When working on a creative project, you:",
+        "options": [
+            "Think about big ideas and possibilities",
+            "Focus on getting each step done properly",
+            "Care about how it affects people",
+            "Work carefully to make every detail right"
+        ]
+    },
+    {
+        "id": 10,
+        "question": "After a long day at university, you recharge by:",
+        "options": [
+            "Spending quiet time alone",
+            "Hanging out with friends or classmates",
+            "Doing something fun or active",
+            "Planning or thinking about your goals"
+        ]
+    },
+    {
+        "id": 11,
+        "question": "You feel most comfortable when:",
+        "options": [
+            "You follow clear steps or instructions",
+            "You try out new methods or ideas",
+            "You take the lead or interact with people",
+            "You work alone and focus deeply"
+        ]
+    },
+    {
+        "id": 12,
+        "question": "You usually:",
+        "options": [
+            "Stick to your usual habits or routines",
+            "Look for new challenges and experiences",
+            "Put others' needs before your own",
+            "Focus on getting good results efficiently"
+        ]
+    },
+    {
+        "id": 13,
+        "question": "In group discussions, you usually:",
+        "options": [
+            "Speak up and share your opinions",
+            "Listen carefully and add ideas when needed",
+            "Try to keep everyone getting along",
+            "Help keep the conversation on track"
+        ]
+    },
+    {
+        "id": 14,
+        "question": "When things are uncertain, you:",
+        "options": [
+            "Prefer to have clear rules or instructions",
+            "Explore different options before choosing",
+            "Try to keep good relationships with people",
+            "Think carefully and make a logical choice"
+        ]
+    },
+    {
+        "id": 15,
+        "question": "Which describes you best?",
+        "options": [
+            "I'm organized, practical, and goal-driven",
+            "I'm creative, flexible, and open to new ideas",
+            "I'm caring, friendly, and cooperative",
+            "I'm analytical, focused, and detail-oriented"
+        ]
     }
 ]
