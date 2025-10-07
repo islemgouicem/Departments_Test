@@ -2,6 +2,9 @@ import { useState, useEffect } from "react"
 import { useNavigate } from "react-router-dom"
 import { ChevronRight } from "lucide-react"
 import questionsData from "../data/questions.json"
+import { answersToCounts } from "../logic/answers_analysis"
+import { getMajorityType, getMinorityType, getDepartmentInfo } from "../logic/personality_analysis"
+
 
 const Test = () => {
 
@@ -33,6 +36,12 @@ const Test = () => {
             if (currentQuestion < totalQuestions - 1) {
                 setCurrentQuestion(currentQuestion + 1)
             } else {
+                // ANALYSIS
+                // const counts = answersToCounts(updatedAnswers)
+                // const mbtiType = getMajorityType(counts)
+                // const department = getDepartmentInfo(mbtiType)
+                // console.log(mbtiType)
+                // console.log(department)
                 navigate("/results")
             }
         }
