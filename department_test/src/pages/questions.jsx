@@ -1,9 +1,11 @@
 import { useState, useEffect } from "react"
 import { useNavigate } from "react-router-dom"
-import { ChevronRight } from "lucide-react"
 import questionsData from "../data/questions.json"
 import { answersToCounts } from "../logic/answers_analysis"
 import { getMajorityType, getDepartmentInfo } from "../logic/personality_analysis"
+import boltSticker from "../assets/bolt.png"
+import dotsSticker from "../assets/dots.png"
+
 
 
 const Test = () => {
@@ -63,49 +65,70 @@ const Test = () => {
     const question = questionsData[currentQuestion]
 
     return (
-        <div className="min-h-screen grid-pattern flex items-center justify-center p-4 md:p-8">
-            <div className="w-full max-w-2xl relative">
+        <div className="min-h-screen grid-pattern flex items-center justify-center px-3 py-6 md:p-8">
+            <div className="w-full max-w-sm md:max-w-xl relative">
 
 
 
+                {/* Green Bolt Sticker (Top Left) */}
+                <img
+                    src={boltSticker}
+                    alt="bolt"
+                    className="absolute -top-7 -left-25 w-40 sm:w-40 rotate-[-5deg]"
+                />
 
+                {/* Dot Grid Sticker (Bottom Right) */}
+                <img
+                    src={dotsSticker}
+                    alt="dots"
+                    className="absolute -bottom-15 -right-22 w-24 sm:w-32 opacity-90"
+                />
                 {/* Main card */}
-                <div className="quiz-card relative">
+                <div className="quiz-card relative overflow-hidden">
+
+                    
 
                     {/* Header */}
                     <div className="text-center mb-8">
-                        <h1 className="text-2xl md:text-3xl font-black mb-2 uppercase tracking-tight">
+                        <h1 className="text-xl sm:text-2xl md:text-3xl font-black mb-2 uppercase tracking-tight">
                             Department Selection Test
                         </h1>
-                        <p className="text-sm font-medium">Skill&Tell and ESCC</p>
+                        <p className="text-sm font-medium">Skill&Tell</p>
                     </div>
 
                     {/* Progress bar */}
-                    <div className="mb-8">
-                        <div className="flex items-center justify-between mb-3">
-                            <span className="text-lg font-bold text-[hsl(var(--accent))]">
-                                {Math.round(progress)}%
+                    <div className="mb-8 flex flex-col items-center">
+                        <div className="flex flex-row items-center gap-2">
+                            <span className="text-lg font-bold text-accent">
+                            {Math.round(progress)}%
                             </span>
-                            <div className="flex gap-2">
-                                {[...Array(totalQuestions)].map((_, i) => (
-                                    <div
-                                        key={i}
-                                        className={`w-6 h-6 rounded border-2 border-black transition-all duration-300 ${i <= currentQuestion
-                                                ? "bg-[hsl(var(--accent))]"
-                                                : "bg-white"
-                                            }`}
-                                    />
-                                ))}
+                            <div className="flex gap-1">
+                            {[...Array(totalQuestions)].map((_, i) => {
+                                const isAnswered = answers[i] !== undefined
+                                const isCurrent = i === currentQuestion
+
+                                return (
+                                <div
+                                    key={i}
+                                    className={`w-4 h-4 md:w-6 md:h-6 rounded border-2 border-black transition-all duration-300 shadow-[1px_1px_0px_rgba(0,0,0,1)] ${
+                                        isAnswered || isCurrent ? "bg-accent" : "bg-white"
+                                    }`}
+                                />
+
+                                )
+                            })}
                             </div>
                         </div>
                     </div>
 
+
+
                     {/* Question */}
                     <div className="mb-8">
-                        <h2 className="text-xl md:text-2xl font-bold text-center mb-4">
+                        <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-center mb-4">
                             Question n°{currentQuestion + 1}
                         </h2>
-                        <p className="text-base md:text-lg text-center font-medium mb-8">
+                        <p className="text-sm sm:text-base md:text-lg text-center font-medium mb-2 sm:mb-3">
                             {question.question}
                         </p>
 
@@ -117,7 +140,7 @@ const Test = () => {
                                     onClick={() => handleOptionSelect(index)}
                                     className={
                                         selectedOption === index
-                                            ? "answer-option-selected"
+                                            ? "answer-option-selected shadow-[4px_4px_0px_rgba(0,0,0,1)]"
                                             : "answer-option-default"
                                     }
                                 >
@@ -128,20 +151,22 @@ const Test = () => {
                     </div>
 
                     {/* Navigation buttons */}
-                    <div className="flex justify-between gap-4 mt-8">
-                        <button onClick={handleBack} className="btn-quiz-secondary">
+                    <div className="flex flex-col-reverse sm:flex-row justify-between gap-3 sm:gap-4 mt-8">
+                        <button onClick={handleBack} className="btn-quiz-secondary flex justify-center items-center">
                             BACK
                         </button>
+
                         <button
                             onClick={handleContinue}
                             disabled={selectedOption === null}
-                            className={`btn-quiz-orange flex items-center gap-2 ${selectedOption === null ? "opacity-50 cursor-not-allowed" : ""
-                                }`}
+                            className={`btn-quiz-orange flex justify-center items-center gap-2 ${
+                            selectedOption === null ? "opacity-50 cursor-not-allowed" : ""
+                            }`}
                         >
                             CONTINUE
-                            <ChevronRight className="w-5 h-5" />
                         </button>
                     </div>
+
                 </div>
             </div>
         </div>
