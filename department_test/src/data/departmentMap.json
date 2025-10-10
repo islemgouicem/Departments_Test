@@ -1,0 +1,274 @@
+{
+  "ENTJ": {
+    "personality_summary": "A confident and goal-driven leader who likes taking charge and making things happen.",
+    "departments": [
+      {
+        "department": "Relex",
+        "department_fit": "Relex is great for people who enjoy leading projects, closing deals, and turning big ideas into real results."
+      },
+      {
+        "department": "Events",
+        "department_fit": "Events is perfect for people who like organizing, managing teams, and making things run efficiently."
+      },
+      {
+        "department": "HR",
+        "department_fit": "HR is a less natural fit for ENTJs because it focuses more on nurturing and emotional support rather than strategic leadership. However, learning empathy and patience here can make them even stronger, more balanced leaders."
+      }
+    ]
+  },
+  "ENTP": {
+    "personality_summary": "A quick thinker who loves sharing ideas and finding smart ways to convince others.",
+    "departments": [
+      {
+        "department": "Relex",
+        "department_fit": "Relex is perfect for those who like debating, brainstorming, and making bold moves in real-world situations."
+      },
+      {
+        "department": "Marketing",
+        "department_fit": "Marketing is a great fit for people who enjoy creative expression, trend awareness, and social energy."
+      },
+      {
+        "department": "Dev",
+        "department_fit": "Dev is less suitable since it demands focus and structured problem-solving rather than quick adaptability. Still, it can help you build discipline and persistence to bring your brilliant ideas to life."
+      }
+    ]
+  },
+  "ESTJ": {
+    "personality_summary": "An organized and reliable planner who knows how to bring order to chaos.",
+    "departments": [
+      {
+        "department": "Events",
+        "department_fit": "Events is a good fit for people who enjoy managing details, leading teams, and making sure everything runs smoothly."
+      },
+      {
+        "department": "Relex",
+        "department_fit": "Relex suits people who can confidently represent others and handle deals with structure and discipline."
+      },
+      {
+        "department": "Design",
+        "department_fit": "Design can be challenging since it requires flexibility and abstract creativity over order and control. Yet, embracing creative freedom here can help you grow beyond structure and discover new ways to lead innovation."
+      }
+    ]
+  },
+  "ESFJ": {
+    "personality_summary": "A friendly and energetic person who loves being around others and lifting the group's spirit.",
+    "departments": [
+      {
+        "department": "Events",
+        "department_fit": "Events is a fun place to connect with people, organize activities, and make everyone feel included and excited."
+      },
+      {
+        "department": "HR",
+        "department_fit": "HR is a great place for supportive and social people who enjoy helping and guiding others."
+      },
+      {
+        "department": "Dev",
+        "department_fit": "Dev is less suitable since it involves solo, technical work rather than social engagement. However, it's an inspiring growth path for developing independence and logical confidence."
+      }
+    ]
+  },
+  "INTP": {
+    "personality_summary": "A curious and logical thinker who enjoys solving problems and exploring new ideas.",
+    "departments": [
+      {
+        "department": "Dev",
+        "department_fit": "Dev is a great place to work on coding, systems, and creative solutions that make things work better."
+      },
+      {
+        "department": "Design",
+        "department_fit": "Design offers room to apply logic and creativity together, shaping smart and aesthetic solutions."
+      },
+      {
+        "department": "Events",
+        "department_fit": "Events can feel overwhelming since it requires fast-paced teamwork and social energy. Still, it's a great opportunity to strengthen communication and adaptability skills."
+      }
+    ]
+  },
+  "ISTP": {
+    "personality_summary": "A calm and practical person who learns best by doing and fixing things hands-on.",
+    "departments": [
+      {
+        "department": "Dev",
+        "department_fit": "Dev gives a chance to build real projects, test ideas, and find efficient ways to solve problems."
+      },
+      {
+        "department": "Design",
+        "department_fit": "Design allows practical minds to create functional and visually appealing results."
+      },
+      {
+        "department": "Relex",
+        "department_fit": "Relex may be less comfortable since it involves negotiation and social engagement, but it's a great way to sharpen your adaptability and communication skills while achieving practical results."
+      }
+    ]
+  },
+  "ISFP": {
+    "personality_summary": "A quiet and artistic creator who likes expressing feelings through visuals and style.",
+    "departments": [
+      {
+        "department": "Design",
+        "department_fit": "Design allows space to be creative, work with colors and layouts, and make ideas look amazing."
+      },
+      {
+        "department": "Marketing",
+        "department_fit": "Marketing helps artistic individuals bring your visual sense into campaigns and creative content."
+      },
+      {
+        "department": "Relex",
+        "department_fit": "Relex is less natural since it requires assertive networking and persuasion. Yet, learning to voice your ideas confidently here can empower your quiet creativity to shine publicly."
+      }
+    ]
+  },
+  "INFP": {
+    "personality_summary": "An imaginative and thoughtful person who looks for meaning and beauty in everything.",
+    "departments": [
+      {
+        "department": "Design",
+        "department_fit": "Design helps turn creative ideas into visuals that inspire and express deep thoughts or values."
+      },
+      {
+        "department": "Marketing",
+        "department_fit": "Marketing allows your to express your creativity and ideals through storytelling, visuals, and campaigns that connect deeply with people."
+      },
+      {
+        "department": "Dev",
+        "department_fit": "Dev is less natural for, as it's structured and logical rather than imaginative. However, it can help you balance creativity with disciplined execution and patience."
+      }
+    ]
+  },
+  "ENFP": {
+    "personality_summary": "An energetic and creative communicator who brings excitement to every idea.",
+    "departments": [
+      {
+        "department": "Marketing",
+        "department_fit": "Marketing is great for people who love sharing ideas, connecting with others, and making things stand out."
+      },
+      {
+        "department": "Events",
+        "department_fit": "Events is a fun place for energetic individuals to bring people together and create lively experiences."
+      },
+      {
+        "department": "Dev",
+        "department_fit": "Dev is a challenging space for, as it demands consistency and logic over spontaneity. Yet, mastering it can help channel your creativity into tangible, structured innovation."
+      }
+    ]
+  },
+  "ESFP": {
+    "personality_summary": "A lively and outgoing person who naturally draws attention and spreads good energy.",
+    "departments": [
+      {
+        "department": "Marketing",
+        "department_fit": "Marketing fits those who enjoy being expressive, creating buzz, and making events or campaigns come alive."
+      },
+      {
+        "department": "Events",
+        "department_fit": "Events is perfect for people who enjoy performing, organizing fun activities, and energizing others."
+      },
+      {
+        "department": "Dev",
+        "department_fit": "Dev is less suitable since it's detail-heavy and technical. Still, it's an excellent way for you to build patience, focus, and depth beyond performance."
+      }
+    ]
+  },
+  "ENFJ": {
+    "personality_summary": "A warm and inspiring person who easily connects and motivates others.",
+    "departments": [
+      {
+        "department": "HR",
+        "department_fit": "HR is perfect for people who like working with teams, sharing ideas clearly, and keeping everyone connected."
+      },
+      {
+        "department": "Relex",
+        "department_fit": "Relex allows caring leaders to guide others, manage teams, and ensure everyone feels supported."
+      },
+      {
+        "department": "Marketing",
+        "department_fit": "Marketing can feel tough, as it prioritizes negotiation and competition over harmony. However, learning assertiveness here strengthens your leadership confidence."
+      }
+    ]
+  },
+  "ISFJ": {
+    "personality_summary": "A caring and dependable person who makes sure everyone feels supported and organized.",
+    "departments": [
+      {
+        "department": "HR",
+        "department_fit": "HR is great for those who like helping others, building trust, and keeping things running smoothly behind the scenes."
+      },
+      {
+        "department": "Design",
+        "department_fit": "Design allows supportive people to express care through thoughtful visuals and create harmony in how ideas are presented."
+      },
+      {
+        "department": "Events",
+        "department_fit": "Events can be less natural since it requires spotlight leadership and fast reactions. Yet, stepping into this space helps you grow confidence and public presence."
+      }
+    ]
+  },
+  "INFJ": {
+    "personality_summary": "A calm and thoughtful person who cares deeply about people's well-being.",
+    "departments": [
+      {
+        "department": "HR",
+        "department_fit": "HR offers a chance to guide and support others while maintaining structure and emotional balance."
+      },
+      {
+        "department": "Design",
+        "department_fit": "Design allows to express your empathy and ideals through visuals that inspire and convey meaning."
+      },
+      {
+        "department": "Marketing",
+        "department_fit": "Marketing is less intuitive as it focuses on visibility and fast-moving trends. But it's a great arena to practice expressing your ideas boldly and creatively."
+      }
+    ]
+  },
+  "INTJ": {
+    "personality_summary": "A focused and strategic thinker who likes giving structure and meaning to ideas.",
+    "departments": [
+      {
+        "department": "Dev",
+        "department_fit": "Dev is great for people who enjoy working on systems, code, and organized projects that bring plans to life."
+      },
+      {
+        "department": "Design",
+        "department_fit": "Design allows strategic thinkers to bring your ideas to life through structured creative visuals."
+      },
+      {
+        "department": "Events",
+        "department_fit": "Events can be challenging for INTJs as it demands spontaneity and people management. Yet, it's an empowering way to develop flexibility and emotional connection."
+      }
+    ]
+  },
+  "ESTP": {
+    "personality_summary": "An active and confident doer who loves competition and fast results.",
+    "departments": [
+      {
+        "department": "Relex",
+        "department_fit": "Relex is perfect for those who enjoy action, teamwork, and challenges that keep things exciting."
+      },
+      {
+        "department": "Events",
+        "department_fit": "Events lets energetic individuals manage tasks quickly, solve problems, and stay in motion."
+      },
+      {
+        "department": "Design",
+        "department_fit": "Design is less natural since it requires introspection and aesthetic sensitivity. However, it's a creative challenge that can refine your eye for detail and patience."
+      }
+    ]
+  },
+  "ISTJ": {
+    "personality_summary": "A disciplined and reliable person who likes structure and steady progress.",
+    "departments": [
+      {
+        "department": "Dev",
+        "department_fit": "Dev suits people who value logic, clear systems, and organized technical work."
+      },
+      {
+        "department": "HR",
+        "department_fit": "HR allows responsible individuals to maintain order, manage systems, and support team structure."
+      },
+      {
+        "department": "Design",
+        "department_fit": "Design is a stretch for ISTJs because it values ambiguity and open creativity over precision. Still, it's a great space to experiment and learn flexibility."
+      }
+    ]
+  }
+}
