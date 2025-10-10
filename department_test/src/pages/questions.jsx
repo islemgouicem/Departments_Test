@@ -81,7 +81,7 @@ const Test = () => {
                 <img
                     src={dotsSticker}
                     alt="dots"
-                    className="absolute -bottom-10 -right-22 w-24 sm:w-32 opacity-90"
+                    className="absolute -bottom-15 -right-22 w-32 opacity-90"
                 />
                 {/* Main card */}
                 <div className="quiz-card relative overflow-hidden">
@@ -98,11 +98,11 @@ const Test = () => {
 
                     {/* Progress bar */}
                     <div className="mb-8 flex flex-col items-center">
-                        <div className="flex flex-row items-center gap-2">
-                            <span className="text-lg font-bold text-accent">
+                        <div className="flex flex-row items-center gap-0.5 md:gap-2">
+                            <span className="text-sm md:text-lg font-bold text-accent">
                             {Math.round(progress)}%
                             </span>
-                            <div className="flex gap-1">
+                            <div className="flex gap-0.5 md:gap-1">
                             {[...Array(totalQuestions)].map((_, i) => {
                                 const isAnswered = answers[i] !== undefined
                                 const isCurrent = i === currentQuestion
@@ -110,7 +110,7 @@ const Test = () => {
                                 return (
                                 <div
                                     key={i}
-                                    className={`w-4 h-4 md:w-6 md:h-6 rounded border-2 border-black transition-all duration-300 shadow-[1px_1px_0px_rgba(0,0,0,1)] ${
+                                    className={`w-3.5 h-3.5 md:w-6 md:h-6 rounded border-2 border-black transition-all duration-300 [0.5px_0.5px_0px_rgba(0,0,0,1)] md:shadow-[1px_1px_0px_rgba(0,0,0,1)] ${
                                         isAnswered || isCurrent ? "bg-accent" : "bg-white"
                                     }`}
                                 />

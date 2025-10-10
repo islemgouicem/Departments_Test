@@ -79,6 +79,10 @@
   @apply btn-start bg-accent text-foreground;
 }
 
+@utility btn-try-again {
+  @apply btn-start bg-primary text-foreground;
+}
+
 @utility btn-quiz-secondary {
   @apply btn-quiz bg-secondary text-foreground;
 }
