@@ -59,7 +59,7 @@ const Index = () => {
                   object-contain transform rotate-[-10deg]
                 "
             />
-            <span className="font-fredoka inline-block mt-2 bg-quiz-green text-black px-15 py-0 rounded-full border-4 border-black rotate-3 max-[468px]:ml-0 ml-6">
+            <span className="font-fredoka relative inline-block mt-2 bg-quiz-green text-black px-15 py-0 rounded-full border-4 border-black rotate-3 max-[468px]:w-fit max-[468px]:block max-[468px]:mx-auto sm:ml-6">
               Test
               <img
                 src={WaveLinesRight}

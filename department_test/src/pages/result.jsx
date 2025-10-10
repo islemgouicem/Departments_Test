@@ -39,19 +39,13 @@ const Results = () => {
           <div
             className="bg-[#FEE7B5] border-2 border-black rounded-[12px] 
             shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] 
-            p-10 w-full max-w-xl min-h-[320px] relative 
+            p-10 w-full max-w-xl relative 
             flex flex-col justify-between"
           >
-            <p className="text-lg md:text-base text-black md:text-xl leading-relaxed mb-8">
+            <p className="text-lg md:text-base text-black md:text-xl leading-relaxed ">
               {description1}
             </p>
-            <button
-              onClick={() => navigate("/")}
-              className="btn-try-again flex items-center justify-center gap-2 bg-[#ffba49] mx-auto"
-            >
-              <RotateCcw className="w-5 h-5" />
-              Try Again
-            </button>
+
           </div>
 
           {/* Character Illustration */}
@@ -70,9 +64,22 @@ const Results = () => {
         </h2>
 
         {/* Content */}
-        
+
         <div className="flex flex-col md:flex-row items-center justify-between gap-1 md:gap-1 mb-10">
 
+
+          {/* Text box */}
+          <div
+            className="bg-[#FEE7B5] border-2 border-black rounded-[12px] 
+            shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] 
+            p-10 w-full max-w-xl relative 
+            flex flex-col justify-between"
+          >
+            <p className="text-lg md:text-base text-black md:text-xl leading-relaxed ">
+              {description2}
+            </p>
+
+          </div>
           {/* Character Illustration */}
           <div className="relative md:w-1/2 flex flex-col items-center justify-center">
             <img
@@ -80,24 +87,6 @@ const Results = () => {
               alt={department2}
               className="w-[100%] max-w-[700px] mx-auto"
             />
-          </div>
-          {/* Text box */}
-          <div
-            className="bg-[#FEE7B5] border-2 border-black rounded-[12px] 
-            shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] 
-            p-10 w-full max-w-xl min-h-[320px] relative 
-            flex flex-col justify-between"
-          >
-            <p className="text-lg md:text-base text-black md:text-xl leading-relaxed mb-8">
-              {description2}
-            </p>
-            <button
-              onClick={() => navigate("/")}
-              className="btn-try-again flex items-center justify-center gap-2 bg-[#ffba49] mx-auto"
-            >
-              <RotateCcw className="w-5 h-5" />
-              Try Again
-            </button>
           </div>
         </div>
 
@@ -112,19 +101,13 @@ const Results = () => {
           <div
             className="bg-[#FEE7B5] border-2 border-black rounded-[12px] 
             shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] 
-            p-10 w-full max-w-xl min-h-[320px] relative 
+            p-10 w-full max-w-xl relative 
             flex flex-col justify-between"
           >
-            <p className="text-lg md:text-base text-black md:text-xl leading-relaxed mb-8">
+            <p className="text-lg md:text-base text-black md:text-xl leading-relaxed ">
               {description3}
             </p>
-            <button
-              onClick={() => navigate("/")}
-              className="btn-try-again flex items-center justify-center gap-2 bg-[#ffba49] mx-auto"
-            >
-              <RotateCcw className="w-5 h-5" />
-              Try Again
-            </button>
+
           </div>
 
           {/* Character Illustration */}
@@ -136,6 +119,13 @@ const Results = () => {
             />
           </div>
         </div>
+        <button
+          onClick={() => navigate("/")}
+          className="btn-try-again flex items-center justify-center gap-2 bg-[#ffba49] mx-auto"
+        >
+          <RotateCcw className="w-5 h-5" />
+          Try Again
+        </button>
       </div>
     </div>
   )
