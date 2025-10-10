@@ -99,7 +99,7 @@ const Index = () => {
 
         {/* Paragraph */}
         <p className="font-poppins text-base md:text-xl mb-10 max-w-2xl mx-auto font-medium leading-relaxed px-4 text-black">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin facilisis nulla vitae sapien gravida, sed tempus elit tincidunt.
+          Want to be a part of our fam but you don't know where to put yourself? Take this small test and discover your potentials!
         </p>
 
         {/* Button section */}
