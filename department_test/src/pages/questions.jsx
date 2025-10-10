@@ -35,7 +35,6 @@ const Test = () => {
         if (selectedOption !== null) {
             const updatedAnswers = { ...answers, [currentQuestion]: selectedOption }
             setAnswers(updatedAnswers)
-            console.log(selectedOption)
 
             if (currentQuestion < totalQuestions - 1) {
                 setCurrentQuestion(currentQuestion + 1)
@@ -45,10 +44,21 @@ const Test = () => {
                 const mbtiType = getMajorityType(counts)
                 const department = getDepartmentInfo(mbtiType)
 
-                console.log("MBTI Type:", mbtiType)
+                console.log(mbtiType)
                 console.log("Department Info:", department)
+                console.log("Department:", department["departments"][0]["department"])
+                console.log("Info:", department["personality_summary"] + "\n" + department["departments"][0]["department_fit"])
 
-                navigate("/results")
+                navigate("/results", {
+                    state: {
+                        department1: department["departments"][0]["department"],
+                        description1: department["personality_summary"] + "\n" + department["departments"][0]["department_fit"],
+                        department2: department["departments"][1]["department"],
+                        description2: department["departments"][1]["department_fit"],
+                        department3: department["departments"][2]["department"],
+                        description3: department["departments"][2]["department_fit"]
+                    }
+                })
             }
         }
     }
