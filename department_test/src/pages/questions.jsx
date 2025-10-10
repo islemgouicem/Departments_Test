@@ -81,7 +81,7 @@ const Test = () => {
                 <img
                     src={dotsSticker}
                     alt="dots"
-                    className="absolute -bottom-15 -right-22 w-24 sm:w-32 opacity-90"
+                    className="absolute -bottom-10 -right-22 w-24 sm:w-32 opacity-90"
                 />
                 {/* Main card */}
                 <div className="quiz-card relative overflow-hidden">
@@ -90,10 +90,10 @@ const Test = () => {
 
                     {/* Header */}
                     <div className="text-center mb-8">
-                        <h1 className="text-xl sm:text-2xl md:text-3xl font-black mb-2 uppercase tracking-tight">
+                        <h1 className="text-xl sm:text-2xl md:text-3xl font-black mb-2 font-playfair font-normal">
                             Department Selection Test
                         </h1>
-                        <p className="text-sm font-medium">Skill&Tell</p>
+                        <p className="text-sm font-medium font-playfair font-normal">Skill and Tell</p>
                     </div>
 
                     {/* Progress bar */}
