@@ -1,5 +1,5 @@
 import { useNavigate } from "react-router-dom";
-import BlueStar from "../assets/icons/vector.png";
+import BlueStar from "../assets/icons/Vector.png";
 import { ArrowRight } from "lucide-react";
 import SmileIcon from "../assets/icons/Misc_04.png";
 import LinesIcon from "../assets/icons/Highlight_05.png";
