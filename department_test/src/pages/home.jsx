@@ -14,7 +14,13 @@ const Index = () => {
   const navigate = useNavigate();
 
   return (
-    <div className="min-h-screen grid-pattern flex items-center justify-center px-4 py-8 relative overflow-hidden bg-[#FFBA49]">
+    <div className="min-h-screen grid-pattern flex flex-col justify-center px-4 py-2 md:py-8 relative overflow-hidden bg-[#FFBA49]">
+      <div className="absolute top-0 left-2">
+        <div className="w-35 md:w-40">
+          <img src="logo_dark.png" alt="logo" className="w-full h-auto" />
+        </div>
+      </div>
+
       <img
         src={girlImage}
         alt="Girl illustration"
@@ -37,25 +43,23 @@ const Index = () => {
 
         {/* Heading */}
         <div className="mb-8 relative">
-          <h1 className="font-playfair font-normal text-5xl md:text-7xl lg:text-8xl leading-tight mb-4 relative z-10 text-black">
-            <span className="inline-block drop-shadow-[4px_4px_0_rgba(255,255,255,1)]">
-              Department
-              <br />
-              Selection
-              <img
-                src={DecorativeCurve}
-                alt="Decorative curve icon"
-                className="
+
+          <h1 className="font-playfair font-normal text-5xl md:text-7xl lg:text-7xl leading-tight mb-4 relative z-10 text-black">
+            <span className="white-drop">Department</span>
+            <br />
+            <span className="white-drop">Selection</span>
+            <img
+              src={DecorativeCurve}
+              alt="Decorative curve icon"
+              className="
                   absolute
                   -left-6 sm:-left-10 md:-left-16 lg:-left-24
                   -top-4 sm:-top-6 md:-top-10 lg:-top-14
                   w-10 h-10 sm:w-14 sm:h-14 md:w-20 md:h-20 lg:w-32 lg:h-32
                   object-contain transform rotate-[-10deg]
                 "
-              />
-            </span>
-
-            <span className="font-fredoka font-medium inline-block bg-[#7CF5A2] text-black px-15 py-0 rounded-full border-4 border-black rotate-3 ml-3">
+            />
+            <span className="font-fredoka inline-block mt-2 bg-quiz-green text-black px-15 py-0 rounded-full border-4 border-black rotate-3 max-[468px]:ml-0 ml-6">
               Test
               <img
                 src={WaveLinesRight}
@@ -63,7 +67,7 @@ const Index = () => {
                 className="
                   absolute
                   -right-4 sm:-right-6 md:-right-8 lg:-right-10
-                  -top-2 sm:-top-3 md:-top-4 lg:-top-6
+                  -top-2 sm:-top-3 md:-top-3 lg:-top-4
                   w-6 h-6 sm:w-8 sm:h-8 md:w-10 md:h-10 lg:w-12 lg:h-12
                   object-contain transform rotate-[-10deg]
                 "
@@ -74,9 +78,9 @@ const Index = () => {
                 className="
                   absolute right-55 top-10 w-6 h-6
                   sm:right-52 sm:top-12 sm:w-8 sm:h-8
-                  md:right-65 md:top-16 md:w-10 md:h-10
-                  lg:right-78 lg:top-20 lg:w-12 lg:h-12
-                  xl:right-76 xl:top-24 xl:w-14 xl:h-14
+                  md:right-63 md:top-16 md:w-10 md:h-10
+                  lg:right-62 lg:top-16 lg:w-12 lg:h-12
+                  xl:right-60 xl:top-15 xl:w-14 xl:h-14
                   object-contain transform rotate-[-10deg]
                 "
               />
@@ -107,7 +111,7 @@ const Index = () => {
           <div className="relative inline-block">
             <button
               onClick={() => navigate("/test")}
-              className="font-poppins font-bold text-lg bg-[#9553E4] text-black border-4 border-black px-8 py-3 rounded-4xl shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] flex items-center gap-3 mb-6 hover:translate-y-1 transition-transform"
+              className="font-poppins font-bold text-lg bg-[#9553E4] text-black border-3 border-black px-8 py-3 rounded-4xl shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] hover:translate-x-[2px] hover:translate-y-[2px] flex items-center gap-3 mb-6"
             >
               START THE TEST
               <ArrowRight className="w-6 h-6" />
@@ -140,7 +144,10 @@ const Index = () => {
           Takes approximately 2-3 minutes to complete
         </p>
 
-        {/* Badge section with Starburst icon */}
+        
+
+      </div>
+      {/* Badge section with Starburst icon */}
         <div className="flex justify-end">
           <div className="relative inline-block mr-8 sm:mr-12 md:mr-16 lg:mr-20">
             <img
@@ -163,8 +170,6 @@ const Index = () => {
             </div>
           </div>
         </div>
-
-      </div>
     </div>
   );
 };
