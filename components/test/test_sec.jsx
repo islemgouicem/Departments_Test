@@ -13,7 +13,7 @@ const SCALE = [
   { value: 1, label: "A little" },
   { value: 2, label: "Sometimes" },
   { value: 3, label: "Often" },
-  { value: 4, label: "Very me" },
+  { value: 4, label: "Very me" },gi
 ]
 
 const QUESTION_POOL = departments.flatMap((dept, deptIndex) =>
@@ -59,7 +59,7 @@ function shuffle(array) {
 
 // safe slug for image filenames (handles spaces / mixed case dept names)
 function slug(name) {
-  return name.trim().toLowerCase().replace(/\s+/g, "-")
+  return name.trim().replace(/\s+/g, "-")
 }
 
 function TestFlow() {
